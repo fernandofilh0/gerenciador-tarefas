@@ -11,6 +11,17 @@ Professor: Prof. Dr. Júnio César de Lima
 
 > Aplicativo Flutter que consome uma API RESTful própria (Node.js) para cadastrar, listar, editar, concluir e excluir tarefas. O repositório contém **os dois projetos**: a API (`api/`) e o aplicativo (`app/`).
 
+## 🌐 Acesso ao Projeto
+
+O projeto está publicado e pode ser acessado pelos seguintes endereços:
+
+- **Aplicativo Web (Flutter):** [Acessar Gerenciador de Tarefas](https://fernandofilh0.github.io/gerenciador-tarefas/)
+- **API REST (Render):** [Consultar API de Tarefas](https://gerenciador-tarefas-api-emax.onrender.com/tarefas)
+
+O aplicativo Flutter consome a API REST hospedada no Render, permitindo realizar operações de cadastro, consulta, edição e exclusão de tarefas diretamente pela interface web.
+
+**Observação:** a API utiliza armazenamento em memória, portanto os dados podem ser perdidos quando o serviço é reiniciado. Além disso, na hospedagem gratuita do Render, o primeiro acesso após um período de inatividade pode demorar alguns instantes.
+
 ## Sumário
 
 1. [Descrição do problema](#1-descrição-do-problema)
@@ -480,18 +491,6 @@ Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
 ### Detalhes da tarefa
 
 ![Tela de detalhes da tarefa](docs/img/detalhes.png)
-
-
-## 🌐 Acesso ao Projeto
-
-O projeto está publicado e pode ser acessado pelos seguintes endereços:
-
-- **Aplicativo Web (Flutter):** [Acessar Gerenciador de Tarefas](https://fernandofilh0.github.io/gerenciador-tarefas/)
-- **API REST (Render):** [Consultar API de Tarefas](https://gerenciador-tarefas-api-emax.onrender.com/tarefas)
-
-O aplicativo Flutter consome a API REST hospedada no Render, permitindo realizar operações de cadastro, consulta, edição e exclusão de tarefas diretamente pela interface web.
-
-**Observação:** a API utiliza armazenamento em memória, portanto os dados podem ser perdidos quando o serviço é reiniciado. Além disso, na hospedagem gratuita do Render, o primeiro acesso após um período de inatividade pode demorar alguns instantes.
 
 
 
