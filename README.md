@@ -6,7 +6,7 @@ Disciplina: Desenvolvimento para Dispositivos Móveis
 Professor: Prof. Dr. Júnio César de Lima
 
 
-> Aplicativo Flutter que consome uma API RESTful própria (Node.js) para cadastrar, listar, editar, concluir e excluir tarefas. O repositório contém **os dois projetos**: a API (`api/`) e o aplicativo (`app/`).
+> Aplicativo Flutter que consome uma API RestFul própria (Node.js) para cadastrar, listar, editar, concluir e excluir tarefas. O repositório contém **os dois projetos**: a API (`api/`) e o aplicativo (`app/`).
 
 ## Sumário
 
