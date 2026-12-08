@@ -482,7 +482,7 @@ Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
 
 O projeto está publicado e pode ser acessado pelos seguintes endereços:
 
-- **Aplicativo Web (Flutter):** [Acessar Gerenciador de Tarefas](https://fernandofilho.github.io/gerenciador-tarefas/)
+- **Aplicativo Web (Flutter):** [Acessar Gerenciador de Tarefas](https://fernandofilh0.github.io/gerenciador-tarefas/)
 - **API REST (Render):** [Consultar API de Tarefas](https://gerenciador-tarefas-api-emax.onrender.com/tarefas)
 
 O aplicativo Flutter consome a API REST hospedada no Render, permitindo realizar operações de cadastro, consulta, edição e exclusão de tarefas diretamente pela interface web.
