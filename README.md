@@ -1,6 +1,6 @@
 # Gerenciador de Tarefas: app Flutter com MVVM, Provider e API REST
 
-Autor: Fernando Machado de Faria Filho
+Aluno: Fernando Machado de Faria Filho
 
 Curso: Sistemas de Informação — IF Goiano, Campus Urutaí
 
