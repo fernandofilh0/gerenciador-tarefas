@@ -20,7 +20,6 @@ O projeto está publicado e pode ser acessado pelos seguintes endereços:
 
 O aplicativo Flutter consome a API REST hospedada no Render, permitindo realizar operações de cadastro, consulta, edição e exclusão de tarefas diretamente pela interface web.
 
-**Observação:** a API utiliza armazenamento em memória, portanto os dados podem ser perdidos quando o serviço é reiniciado. Além disso, na hospedagem gratuita do Render, o primeiro acesso após um período de inatividade pode demorar alguns instantes.
 
 ## Sumário
 
