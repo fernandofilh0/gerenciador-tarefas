@@ -1,9 +1,9 @@
 # Gerenciador de Tarefas: app Flutter com MVVM, Provider e API REST
 
-**Autor:** [Fernando Machado de Faria Filho]
-**Curso:** Sistemas de Informação, IF Goiano, Campus Urutaí
-**Disciplina:** Desenvolvimento para Dispositivos Móveis
-**Professor:** Prof. Dr. Júnio César de Lima
+Autor: Fernando Machado de Faria Filho
+Curso: Sistemas de Informação — IF Goiano, Campus Urutaí
+Disciplina: Desenvolvimento para Dispositivos Móveis
+Professor: Prof. Dr. Júnio César de Lima
 
 
 > Aplicativo Flutter que consome uma API RESTful própria (Node.js) para cadastrar, listar, editar, concluir e excluir tarefas. O repositório contém **os dois projetos**: a API (`api/`) e o aplicativo (`app/`).
