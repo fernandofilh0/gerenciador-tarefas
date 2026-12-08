@@ -477,6 +477,19 @@ Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
 
 ![Formulário de cadastro de tarefa](docs/img/formulario.png)
 
+
+## 🌐 Acesso ao Projeto
+
+O projeto está publicado e pode ser acessado pelos seguintes endereços:
+
+- **Aplicativo Web (Flutter):** [Acessar Gerenciador de Tarefas](https://fernandofilho.github.io/gerenciador-tarefas/)
+- **API REST (Render):** [Consultar API de Tarefas](https://gerenciador-tarefas-api-emax.onrender.com/tarefas)
+
+O aplicativo Flutter consome a API REST hospedada no Render, permitindo realizar operações de cadastro, consulta, edição e exclusão de tarefas diretamente pela interface web.
+
+**Observação:** a API utiliza armazenamento em memória, portanto os dados podem ser perdidos quando o serviço é reiniciado. Além disso, na hospedagem gratuita do Render, o primeiro acesso após um período de inatividade pode demorar alguns instantes.
+
+
 ### Detalhes da tarefa
 
 ![Tela de detalhes da tarefa](docs/img/detalhes.png)
