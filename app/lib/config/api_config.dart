@@ -1,6 +1,3 @@
-
-import 'package:flutter/foundation.dart';
-
 /// Configuração do endereço da API REST.
 class ApiConfig {
   const ApiConfig._();
