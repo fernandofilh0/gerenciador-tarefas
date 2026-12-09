@@ -4,7 +4,7 @@ Aluno: Fernando Machado de Faria Filho
 
 Curso: Sistemas de Informação — IF Goiano, Campus Urutaí
 
-Disciplina: Desenvolvimento para Dispositivos Móveis
+Disciplina: Programação para Dispositivos Móveis
 
 Professor: Prof. Dr. Júnio César de Lima
 
