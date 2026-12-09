@@ -240,7 +240,9 @@ gerenciador-tarefas/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
-├── .github/workflows/ci.yml      # testes automáticos (API e app)
+.github/workflows/
+├── ci.yml                    # testes automáticos (API e app)
+└── deploy.yml                # publicação do Flutter no GitHub Pages
 ├── docs/img/                     # capturas de tela usadas no README
 ├── api/                          # API REST (Node.js, sem dependências)
 │   ├── package.json
@@ -339,7 +341,10 @@ Future<Tarefa> criar(Tarefa tarefa) async {
 }
 ```
 
-Quando o status não é o esperado, o service lança `ApiException` com a mensagem enviada pela API. O endereço base vem de `ApiConfig` (`10.0.2.2` no emulador Android, `localhost` nos demais casos, ou o valor de `--dart-define=API_URL`).
+Quando o status não é o esperado, o service lança `ApiException` com a mensagem enviada pela API.
+
+O endereço base é definido em `ApiConfig`. Por padrão, o aplicativo utiliza a API publicada no Render (`https://gerenciador-tarefas-api-emax.onrender.com`). Para desenvolvimento local ou utilização de outro servidor, é possível informar um endereço personalizado por meio de `--dart-define=API_URL`.
+
 
 ### ViewModel: `TarefaViewModel`
 Estende `ChangeNotifier`. Guarda a lista, o indicador de carregamento, a mensagem de erro e a ordenação, e chama `notifyListeners()` a cada mudança. Principais comandos:
@@ -425,21 +430,16 @@ Verificações opcionais: `flutter analyze` e `flutter test`.
 
 | Onde o app roda | Endereço usado para a API |
 |---|---|
-| Chrome, desktop, simulador iOS | `http://localhost:3000` (automático) |
-| Emulador Android | `http://10.0.2.2:3000` (automático) |
-| Celular físico | Informe o IP do computador: `flutter run --dart-define=API_URL=http://192.168.0.10:3000` (celular e PC na mesma rede) |
+| Chrome, desktop, simulador iOS | API publicada no Render (padrão) |
+| Emulador Android | API publicada no Render (padrão) |
+| Celular físico | API publicada no Render (padrão) |
 
-**Android:** edite `app/android/app/src/main/AndroidManifest.xml`, adicionando a permissão de internet e liberando HTTP sem criptografia (somente para desenvolvimento; em produção use HTTPS):
+Para utilizar uma API local durante o desenvolvimento, informe o endereço desejado com `--dart-define=API_URL`. Por exemplo:
 
-```xml
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <uses-permission android:name="android.permission.INTERNET" />
-    <application
-        android:usesCleartextTraffic="true"
-        ... >
-```
+- Chrome: `flutter run -d chrome --dart-define=API_URL=http://localhost:3000`
+- Emulador Android: `flutter run --dart-define=API_URL=http://10.0.2.2:3000`
+- Celular físico: informe o IP do computador na rede local.
 
----
 
 ## 6. Conclusão
 
@@ -458,7 +458,8 @@ O projeto atingiu os objetivos propostos: o aplicativo realiza o CRUD completo d
 - Autenticação (Basic ou JWT, enviando o cabeçalho `Authorization`).
 - Camada de *repository* entre o ViewModel e o Service, com cache local.
 - Categorias, prazos e lembretes.
-- Testes de integração e publicação da API em um servidor com HTTPS.
+- Ampliar os testes de integração entre o aplicativo Flutter e a API REST.
+- Implementar monitoramento e melhorias de disponibilidade da API publicada.
 
 ---
 
