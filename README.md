@@ -252,6 +252,7 @@ gerenciador-tarefas/
 └── app/                          # aplicativo Flutter
     ├── pubspec.yaml
     ├── analysis_options.yaml
+    ├── web/                    # arquivos de configuração da versão Web
     ├── lib/
     │   ├── main.dart             # MultiProvider + MaterialApp
     │   ├── config/api_config.dart
@@ -403,28 +404,6 @@ O `Dismissible` exige que o item saia da lista assim que é arrastado. Por isso 
 - [Node.js](https://nodejs.org) 18 ou superior
 - [Flutter SDK](https://docs.flutter.dev/get-started/install) (estável) e um emulador Android ou o navegador Chrome
 
-### 1) Subir a API
-
-```bash
-cd api
-npm start        # http://localhost:3000
-```
-
-Teste rápido: `curl http://localhost:3000/tarefas`
-
-### 2) Rodar o app
-
-```bash
-cd app
-
-# Só na primeira vez, se as pastas android/ e web/ ainda não existirem:
-flutter create . --project-name gerenciador_tarefas --org ifgoiano.urt --platforms=android,web
-
-flutter pub get
-flutter run -d chrome        # ou: flutter run  (emulador/dispositivo Android)
-```
-
-Verificações opcionais: `flutter analyze` e `flutter test`.
 
 ### Configuração por plataforma
 
